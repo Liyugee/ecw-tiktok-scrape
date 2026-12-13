@@ -1,0 +1,20 @@
+{
+  "items": [],
+  "scrapedAt": "2026-12-13T03:33:16Z",
+  "keywords": [
+    "storage box",
+    "ceramic cup",
+    "pillow",
+    "aroma diffuser"
+  ],
+  "warnings": [
+    "keyword 'storage box': search page returned HTTP 404",
+    "keyword 'storage box': no product cards extracted from rendered DOM; selectors may have changed or the page is blocked",
+    "keyword 'ceramic cup': search page returned HTTP 404",
+    "keyword 'ceramic cup': no product cards extracted from rendered DOM; selectors may have changed or the page is blocked",
+    "keyword 'pillow': search page returned HTTP 404",
+    "keyword 'pillow': no product cards extracted from rendered DOM; selectors may have changed or the page is blocked",
+    "keyword 'aroma diffuser': search page returned HTTP 404",
+    "keyword 'aroma diffuser': no product cards extracted from rendered DOM; selectors may have changed or the page is blocked"
+  ]
+}
