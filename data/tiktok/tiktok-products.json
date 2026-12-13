@@ -1,20 +1,17 @@
 {
   "items": [],
-  "scrapedAt": "2026-12-13T03:33:16Z",
+  "scrapedAt": "2026-12-13T14:42:09Z",
   "keywords": [
+    "yoga mat",
     "storage box",
-    "ceramic cup",
-    "pillow",
-    "aroma diffuser"
+    "ceramic cup"
   ],
   "warnings": [
+    "keyword 'yoga mat': search page returned HTTP 404",
+    "keyword 'yoga mat': no product cards extracted from rendered DOM; selectors may have changed or the page is blocked",
     "keyword 'storage box': search page returned HTTP 404",
     "keyword 'storage box': no product cards extracted from rendered DOM; selectors may have changed or the page is blocked",
     "keyword 'ceramic cup': search page returned HTTP 404",
-    "keyword 'ceramic cup': no product cards extracted from rendered DOM; selectors may have changed or the page is blocked",
-    "keyword 'pillow': search page returned HTTP 404",
-    "keyword 'pillow': no product cards extracted from rendered DOM; selectors may have changed or the page is blocked",
-    "keyword 'aroma diffuser': search page returned HTTP 404",
-    "keyword 'aroma diffuser': no product cards extracted from rendered DOM; selectors may have changed or the page is blocked"
+    "keyword 'ceramic cup': no product cards extracted from rendered DOM; selectors may have changed or the page is blocked"
   ]
 }
